@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Bug Father</title>
+  <meta name="description" content="404: Serious Developer Not Found. Part-time human, full-time bug creator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved or system theme before first paint to avoid flash
+    (() => {
+      try {
+        const saved = localStorage.getItem("theme") || "system";
+        const resolved =
+          saved === "system"
+            ? window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light"
+            : saved;
+        document.documentElement.classList.remove("light", "dark");
+        document.documentElement.classList.add(resolved);
+        document.documentElement.style.colorScheme = resolved;
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body class="page-grid">
+  <!-- Subtle radial dot-grid background -->
+  <div class="dot-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <p>Portfolio</p>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme">
+          <!-- Sun icon (shown in light mode) -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in dark mode) -->
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-wrap">
+    <div class="container">
+      <div class="content-stack">
+
+        <!-- Hero / Intro Section -->
+        <section>
+          <div class="hero-header">
+            <img src="banana-cat.jpg" alt="The Bug Father" class="avatar-box" style="object-fit: cover;" />
+            <div class="hero-identity">
+              <h2>The Bug Father</h2>
+              <p>Full time bug creator</p>
+            </div>
+          </div>
+
+          <div class="info-list">
+            <div class="info-row">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m16 18 6-6-6-6"></path>
+                <path d="m8 6-6 6 6 6"></path>
+              </svg>
+              <span>404: Serious Developer Not Found.</span>
+            </div>
+
+            <div class="info-row">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              </svg>
+              <span>Chennai, India</span>
+            </div>
+
+            <a class="info-row info-link" href="mailto:asta@itsuki.dev">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              </svg>
+              <span>asta@itsuki.dev</span>
+            </a>
+
+            <a class="info-row info-link" href="https://github.com/asta-learns" target="_blank" rel="noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>github.com/asta-learns</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section>
+          <h2 class="section-heading">About</h2>
+          <div class="about-body">
+            <p><strong>404: Serious Developer Not Found.</strong></p>
+            <p>
+              Part-time human, full-time bug creator. I teach machines to learn, teach bugs to multiply,
+              and occasionally convince Python that my code makes sense.
+            </p>
+            <p>
+              Powered by curiosity, questionable ideas, and an unhealthy amount of Stack Overflow.
+            </p>
+            <p>
+              Currently training my brain to become an AI engineer. Results may vary. 🚀
+            </p>
+          </div>
+        </section>
+
+        <!-- Technical Expertise -->
+        <section>
+          <h2 class="section-heading">Technical Expertise</h2>
+          <p class="expertise-paragraph">
+            I write Python like I have no idea what I'm doing, use Machine Learning to make educated guesses with mathematics, and dive into Deep Learning where sleeping is not included. My Neural Networks have more connections than my social life, while my SQL usually boils down to selecting everything from problems. I rely on Git to professionally undo my mistakes, Docker to put my problems in containers, and Debugging to create bugs just to fix them—all backed by Googling with confidence and being fluent in Stack Overflow.
+          </p>
+        </section>
+
+        <!-- Projects Section -->
+        <section>
+          <h2 class="section-heading">Projects</h2>
+          <div class="projects-stack">
+            <article class="project-item">
+              <h3 class="project-name">1. Procrastination Prediction Engine</h3>
+              <div class="project-details">
+                <p class="project-meta"><strong>Tech Stack:</strong> Python, Scikit-learn, Questionable Life Choices</p>
+                <p class="project-desc">
+                  A machine learning model that predicts whether I'll finish a task today or confidently move it to tomorrow.
+                </p>
+                <p class="project-meta"><strong>Accuracy:</strong> 99.9%. Unfortunately, trained on my own data.</p>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <h3 class="project-name">2. Artificially Intelligent Excuse Generator</h3>
+              <div class="project-details">
+                <p class="project-meta"><strong>Tech Stack:</strong> Python, NLP, Creativity</p>
+                <p class="project-desc">
+                  An AI-powered excuse generator capable of explaining why the code isn't working, why the deadline was missed,
+                  and why the coffee machine is responsible.
+                </p>
+                <p class="project-meta"><strong>Key Feature:</strong> Never runs out of excuses. Unlike my laptop battery.</p>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <h3 class="project-name">3. Neural Network for Detecting Mom's Mood</h3>
+              <div class="project-details">
+                <p class="project-meta"><strong>Tech Stack:</strong> TensorFlow, Deep Learning, Survival Instinct</p>
+                <p class="project-desc">
+                  A deep learning model designed to classify incoming messages into three categories:
+                  "Okay", "We need to talk", and "Come here."
+                </p>
+                <p class="project-meta"><strong>Current Status:</strong> Still training. Dataset is terrifying.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="current-year"></span> The Bug Father</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
